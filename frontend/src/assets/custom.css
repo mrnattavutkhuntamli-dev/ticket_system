@@ -1,0 +1,20 @@
+/* src/assets/custom.css (หรือ base.css) */
+
+/* กำหนด Font Family ทั่วไป */
+body {
+    font-family: 'Inter', 'Sarabun', sans-serif;
+}
+
+/* Custom Scrollbar for Sidebar */
+#sidebar nav::-webkit-scrollbar {
+    width: 4px;
+}
+#sidebar nav::-webkit-scrollbar-thumb {
+    background-color: #475569;
+    border-radius: 4px;
+}
+
+/* หากต้องการใช้ transition สำหรับข้อความที่หายไป/ปรากฏ: */
+/* .sidebar-text {
+    transition: opacity 300ms;
+} */

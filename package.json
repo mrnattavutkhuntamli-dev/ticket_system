@@ -1,0 +1,18 @@
+{
+  "name": "ticket_system",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start":"cd helpdesk_vue && npm run dev",
+    "backend":"cd helpdesk_go && go run ./cmd/server/main.go",
+    "dev": "concurrently -n \"GO,VUE\" -c \"blue,green\" \"npm run backend\" \"npm run start\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

@@ -1,0 +1,49 @@
+helpdesk/
+│
+├── cmd/
+│   └── server/
+│       └── main.go
+│
+├── config/
+│   └── config.go
+│   └── env.go
+│
+├── internal/
+│   ├── database/
+│   │   └── db.go
+│   │
+│   ├── models/
+│   │   ├── user.go
+│   │   ├── ticket.go
+│   │   ├── ticket_comment.go
+│   │   └── ticket_attachment.go
+│   │
+│   ├── repositories/
+│   │   ├── user_repository.go
+│   │   ├── ticket_repository.go
+│   │   └── comment_repository.go
+│   │
+│   ├── services/
+│   │   ├── user_service.go
+│   │   ├── ticket_service.go
+│   │   └── comment_service.go
+│   │
+│   ├── handlers/
+│   │   ├── user_handler.go
+│   │   ├── ticket_handler.go
+│   │   └── comment_handler.go
+│   │
+│   ├── routes/
+│   │   └── routes.go
+│   │
+│   └── utils/
+│       ├── response.go
+│       └── hash.go
+│
+├── migrations/
+│   └── *.sql
+│
+├── go.mod
+└── go.sum
+
+go run ./cmd/server/main.go
